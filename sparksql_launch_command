@@ -14,3 +14,4 @@ docker exec -it spark-iceberg spark-sql \
   --conf spark.sql.catalog.nessie.s3.access-key-id=admin \
   --conf spark.sql.catalog.nessie.s3.secret-access-key=password \
   --conf spark.sql.defaultCatalog=nessie
+
